@@ -28,7 +28,7 @@ user_pref("userChrome.tab.lepton_like_padding",       false); // Original
 user_pref("userChrome.tab.photon_like_padding",        true); // Photon
 
 user_pref("userChrome.tab.dynamic_separator",         false); // Original, Proton
-user_pref("userChrome.tab.static_separator",           true); // Photon
+user_pref("userChrome.tab.static_separator",           false); // Photon
 user_pref("userChrome.tab.static_separator.selected_accent", false); // Just option
 user_pref("userChrome.tab.bar_separator",             false); // Just option
 
@@ -371,3 +371,5 @@ user_pref("mousewheel.transaction.timeout",                  1500);            /
 user_pref("toolkit.scrollbox.horizontalScrollDistance",         4);            ///        5
 user_pref("toolkit.scrollbox.verticalScrollDistance",           3);            ///        3
 */
+
+user_pref("userChrome.tab.blue_accent",true);

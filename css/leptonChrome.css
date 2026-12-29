@@ -3813,13 +3813,6 @@
   }
   /*= Downloads Panel ========================================================*/
   @media -moz-pref("userChrome.decoration.download_panel") {
-    /* Accent Color for downloaded item */
-    #downloadsListBox .download-state[exists] .downloadDetails {
-      color: var(--button-primary-bgcolor);
-    }
-    #downloadsListBox .download-state[exists] .downloadDetails.downloadDetailsHover {
-      color: var(--button-primary-hover-bgcolor);
-    }
     /* File moved or missing */
     #downloadsListBox .download-state:not([exists], [state="0"]) .downloadTarget {
       text-decoration: line-through;

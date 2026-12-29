@@ -21,3 +21,11 @@
   display: none !important;
 }
 */
+:root {
+--tab-border-radius: 0px !important;
+--toolbarbutton-border-radius: 0px !important;
+--button-border-radius: 0px !important;
+--border-radius-medium: 0px !important;
+--arrowpanel-border-radius: 0px !important;
+--arrowpanel-menuitem-border-radius: 0px !important;
+}
